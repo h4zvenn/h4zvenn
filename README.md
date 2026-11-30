@@ -19,6 +19,8 @@ I build tools for tasks I run into myself, from saving notes on my phone to diag
 
 **Open to** junior backend roles, Python internships, and open-source collaboration.
 
+**Website:** [kuzmenko.vip](https://kuzmenko.vip)
+
 ## Featured projects
 
 ### 🎮 PC Gaming Optimization Guide
@@ -44,7 +46,7 @@ A Python bot that turns Telegram messages into Markdown notes for Obsidian.
 
 `Python` · `Telegram Bot API` · `Markdown`
 
-[View repository](https://github.com/h4zvenn/telegram-obsidian-bot-ru)
+[View repository](https://github.com/h4zvenn/telegram-obsidian-bot)
 
 ---
 
