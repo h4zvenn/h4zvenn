@@ -11,7 +11,7 @@ Gorzów Wielkopolski, Poland
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=googlechrome&logoColor=white)](https://kuzmenko.vip)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/h4zvenn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h4zvenn)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=offkuzmenko@gmail.com&su=Zapytanie%20z%20GitHub&body=Cze%C5%9B%C4%87%20Maksym%2C%0A%0A)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=offkuzmenko@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/h4zvenn)
 [![Resume](https://img.shields.io/badge/Resume-PDF-333333?style=flat-square)](https://github.com/h4zvenn/cv/raw/main/Maksym_Kuzmenko_CV.pdf)
 
