@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Maksym Kuzmenko
@@ -10,6 +9,7 @@ Python · Web Development · Automation
 Gorzów Wielkopolski, Poland
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=googlechrome&logoColor=white)](https://kuzmenko.vip)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/h4zvenn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h4zvenn)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:offkuzmenko@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/h4zvenn)
@@ -19,14 +19,15 @@ Gorzów Wielkopolski, Poland
 
 ## About me
 
-I'm a junior software developer based in Poland.
-I work on personal projects using Python, JavaScript
-and automation tools.
+I build Python tools and Telegram bots to automate everyday
+tasks on Windows. I also create websites for small businesses
+and offer computer support.
 
-I'm currently learning backend development and
-improving my testing and debugging skills.
+I'm currently learning backend development, with a focus on
+APIs, databases and software testing.
 
-Open to junior developer positions and internships.
+Open to junior developer positions, internships and freelance
+web development projects.
 
 ## Technical skills
 
@@ -36,7 +37,6 @@ Open to junior developer positions and internships.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 **Currently learning:** FastAPI, PostgreSQL, pytest.
 
@@ -44,31 +44,35 @@ Open to junior developer positions and internships.
 
 ### Safe PC Assistant Bot
 
-A Python application for checking Windows system status
-and running predefined tasks through Telegram.
+A Python application that allows authorized users to check
+Windows system status and run predefined tasks from Telegram.
 
-Includes user authorization, command restrictions
-and configuration validation.
+- User authorization and restricted command execution.
+- System diagnostics and application management.
+- Configuration validation and automated tests.
 
-`Python` · `Telegram Bot API` · `PowerShell`
+`Python` · `Telegram Bot API` · `PowerShell` · `pytest`
 
-[View repository](https://github.com/h4zvenn/safe-pc-assistant-bot)
+[Repository](https://github.com/h4zvenn/safe-pc-assistant-bot) · [Tests](https://github.com/h4zvenn/safe-pc-assistant-bot/tree/main/tests)
 
 ### Telegram Obsidian Bot
 
-A Python bot for saving text and voice messages
-as Markdown notes in Obsidian.
+A Telegram bot that saves text and voice messages as
+Markdown notes in Obsidian.
 
-Designed to make capturing notes from a phone easier.
+Makes it easier to capture ideas and tasks from a phone
+without opening Obsidian manually.
 
 `Python` · `Telegram Bot API` · `Markdown`
 
-[View repository](https://github.com/h4zvenn/telegram-obsidian-bot)
+[Repository](https://github.com/h4zvenn/telegram-obsidian-bot)
 
 ### kuzmenko.vip
 
-My portfolio website featuring responsive layouts,
-web development services and demonstration projects.
+My web development and computer support website.
+
+Includes responsive layouts, service pages and demo websites
+for small businesses.
 
 `HTML` · `CSS` · `JavaScript`
 
