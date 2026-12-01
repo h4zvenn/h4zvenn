@@ -1,87 +1,60 @@
-<div align="center">
+<!-- Generated from h4zvenn/cv: profile.json. Edit the source, not this file. -->
 
 # Maksym Kuzmenko
 
-**Junior Software Developer**
-
-Python · Web Development · Automation
+**Junior Software Developer | Python & Automation**
 
 Gorzów Wielkopolski, Poland
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=googlechrome&logoColor=white)](https://kuzmenko.vip)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/h4zvenn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h4zvenn)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=offkuzmenko@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/h4zvenn)
-[![Resume](https://img.shields.io/badge/Resume-PDF-333333?style=flat-square)](https://github.com/h4zvenn/cv/raw/main/Maksym_Kuzmenko_CV.pdf)
+[Resume (PDF)](https://github.com/h4zvenn/cv/blob/main/Maksym_Kuzmenko_CV.pdf) · [Website](https://kuzmenko.vip) · [LinkedIn](https://www.linkedin.com/in/h4zvenn) · [Email](mailto:offkuzmenko@gmail.com)
 
-</div>
+## About
 
-## About me
-
-I build Python tools and Telegram bots to automate everyday
-tasks on Windows. I also create websites for small businesses
-and offer computer support.
-
-I'm currently learning backend development, with a focus on
-APIs, databases and software testing.
-
-Open to junior developer positions, internships and freelance
-web development projects.
+I build Python automation tools, Telegram bots and web interfaces through personal projects. I am looking for my first software development role, with a focus on backend development and automation.
 
 ## Technical skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Currently learning:** FastAPI, PostgreSQL, pytest.
+- **Languages:** Python, JavaScript, HTML, CSS, PowerShell
+- **Tools:** Git, GitHub, VS Code, Python virtual environments
+- **Practical skills:** API integration, debugging, configuration, automated testing
+- **Currently learning:** FastAPI, SQL, PostgreSQL, Docker
 
 ## Selected projects
 
-Trionix is my collection of practical automation tools and technical resources. The following repositories are publicly available.
-
 ### Trionix Assistant
 
-A Python application that allows authorized users to check
-Windows system status and run predefined tasks from Telegram.
+A personal Telegram assistant for Windows diagnostics and Obsidian notes.
 
-- User authorization and restricted command execution.
-- System diagnostics and application management.
-- Configuration validation and automated tests.
+**Stack:** Python, Telegram Bot API, PowerShell
 
-`Python` · `Telegram Bot API` · `PowerShell` · `pytest`
+- Restricts PC actions to authorized users and predefined commands.
+- Captures text and voice notes in Markdown; includes configuration checks and tests.
 
-[Repository](https://github.com/h4zvenn/trionix-assistant) · [Tests](https://github.com/h4zvenn/trionix-assistant/tree/main/tests)
-
-### Trionix Notes
-
-A Telegram bot that saves text and voice messages as
-Markdown notes in Obsidian.
-
-Makes it easier to capture ideas and tasks from a phone
-without opening Obsidian manually.
-
-`Python` · `Telegram Bot API` · `Markdown`
-
-[Repository](https://github.com/h4zvenn/trionix-notes-bot)
+Private project
 
 ### Trionix Gaming
 
-A practical Windows 11 gaming optimization guide focused on measurable results, reversible changes and controlled benchmarks.
+A bilingual PC gaming guide focused on reversible changes and repeatable benchmarks.
 
-[Read the guide](https://h4zvenn.github.io/trionix-gaming/docs/ultimate-pc-gaming-guide-2026.html) · [Repository](https://github.com/h4zvenn/trionix-gaming)
+**Stack:** Markdown, Jekyll, HTML, CSS, JavaScript
+
+- Maintains English and Russian guides with automated site and link checks.
+- Developing a local Python-based content editor for articles and navigation.
+
+[Live guide](https://h4zvenn.github.io/trionix-gaming/) · [Source code](https://github.com/h4zvenn/trionix-gaming)
 
 ### kuzmenko.vip
 
-My web development and computer support website.
+A Polish-language website for web development and computer support services.
 
-Includes responsive layouts, service pages and demo websites
-for small businesses.
+**Stack:** HTML, CSS, JavaScript
 
-`HTML` · `CSS` · `JavaScript`
+- Built responsive pages, demonstration projects and a contact form.
 
 [Visit website](https://kuzmenko.vip)
+
+Other personal projects in development include Trionix Control (Windows diagnostics) and Trionix AI (local AI workspace).
+
+---
+
+[Resume source and update instructions](https://github.com/h4zvenn/cv)
