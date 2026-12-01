@@ -42,7 +42,9 @@ web development projects.
 
 ## Selected projects
 
-### Safe PC Assistant Bot
+Trionix is my collection of practical automation tools and technical resources. The following repositories are publicly available.
+
+### Trionix Assistant
 
 A Python application that allows authorized users to check
 Windows system status and run predefined tasks from Telegram.
@@ -53,9 +55,9 @@ Windows system status and run predefined tasks from Telegram.
 
 `Python` · `Telegram Bot API` · `PowerShell` · `pytest`
 
-[Repository](https://github.com/h4zvenn/safe-pc-assistant-bot) · [Tests](https://github.com/h4zvenn/safe-pc-assistant-bot/tree/main/tests)
+[Repository](https://github.com/h4zvenn/trionix-assistant) · [Tests](https://github.com/h4zvenn/trionix-assistant/tree/main/tests)
 
-### Telegram Obsidian Bot
+### Trionix Notes
 
 A Telegram bot that saves text and voice messages as
 Markdown notes in Obsidian.
@@ -65,7 +67,13 @@ without opening Obsidian manually.
 
 `Python` · `Telegram Bot API` · `Markdown`
 
-[Repository](https://github.com/h4zvenn/telegram-obsidian-bot)
+[Repository](https://github.com/h4zvenn/trionix-notes)
+
+### Trionix Gaming
+
+A practical Windows 11 gaming optimization guide focused on measurable results, reversible changes and controlled benchmarks.
+
+[Read the guide](https://h4zvenn.github.io/gaming-pc-optimization-guide/docs/ultimate-pc-gaming-guide-2026.html) · [Repository](https://github.com/h4zvenn/gaming-pc-optimization-guide)
 
 ### kuzmenko.vip
 
