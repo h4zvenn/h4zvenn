@@ -73,7 +73,7 @@ without opening Obsidian manually.
 
 A practical Windows 11 gaming optimization guide focused on measurable results, reversible changes and controlled benchmarks.
 
-[Read the guide](https://h4zvenn.github.io/gaming-pc-optimization-guide/docs/ultimate-pc-gaming-guide-2026.html) · [Repository](https://github.com/h4zvenn/gaming-pc-optimization-guide)
+[Read the guide](https://h4zvenn.github.io/trionix-gaming/docs/ultimate-pc-gaming-guide-2026.html) · [Repository](https://github.com/h4zvenn/trionix-gaming)
 
 ### kuzmenko.vip
 
