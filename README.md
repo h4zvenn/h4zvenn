@@ -67,7 +67,7 @@ without opening Obsidian manually.
 
 `Python` · `Telegram Bot API` · `Markdown`
 
-[Repository](https://github.com/h4zvenn/trionix-notes)
+[Repository](https://github.com/h4zvenn/trionix-notes-bot)
 
 ### Trionix Gaming
 
