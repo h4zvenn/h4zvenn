@@ -1,5 +1,3 @@
-<!-- Generated from h4zvenn/cv: profile.json. Edit the source, not this file. -->
-
 <div align="center">
 
 # Maksym Kuzmenko
@@ -58,7 +56,7 @@ Private project
 A bilingual PC gaming guide focused on reversible changes and repeatable benchmarks.
 
 - Maintains English and Russian guides with automated site and link checks.
-- Developing a local Python-based content editor for articles and navigation.
+- Organizes guides by topic, with automated checks for navigation and page links.
 
 `Markdown` · `Jekyll` · `HTML` · `CSS` · `JavaScript`
 
@@ -78,4 +76,4 @@ Other personal projects in development include Trionix Control (Windows diagnost
 
 ---
 
-[Resume source and update instructions](https://github.com/h4zvenn/cv)
+[English CV (PDF)](https://github.com/h4zvenn/cv/blob/main/Maksym_Kuzmenko_CV.pdf)
