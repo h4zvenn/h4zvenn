@@ -53,12 +53,12 @@ Private project
 
 ### Trionix Gaming
 
-A bilingual PC gaming guide focused on reversible changes and repeatable benchmarks.
+A bilingual PC optimization guide covering Windows, PowerShell, diagnostics and useful software.
 
 - Maintains English and Russian guides with automated site and link checks.
-- Organizes guides by topic, with automated checks for navigation and page links.
+- Includes practical system settings, downloadable diagnostics scripts and repeatable performance checks.
 
-`Markdown` · `Jekyll` · `HTML` · `CSS` · `JavaScript`
+`Astro` · `Markdown` · `SCSS` · `JavaScript` · `PowerShell`
 
 [Live guide](https://h4zvenn.github.io/trionix-gaming/) · [Repository](https://github.com/h4zvenn/trionix-gaming)
 
