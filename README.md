@@ -13,7 +13,7 @@ Gorzów Wielkopolski, Poland
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h4zvenn)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=offkuzmenko%40gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/h4zvenn)
-[![Resume](https://img.shields.io/badge/Resume-PDF-333333?style=flat-square)](https://github.com/h4zvenn/cv/raw/main/Maksym_Kuzmenko_CV.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-333333?style=flat-square)](https://github.com/h4zvenn/cv/raw/main/Maksym_Kuzmenko_CV_EN.pdf)
 
 </div>
 
@@ -76,4 +76,4 @@ Other personal projects in development include Trionix Control (Windows diagnost
 
 ---
 
-[English CV (PDF)](https://github.com/h4zvenn/cv/blob/main/Maksym_Kuzmenko_CV.pdf)
+[English CV (PDF)](https://github.com/h4zvenn/cv/blob/main/Maksym_Kuzmenko_CV_EN.pdf)
